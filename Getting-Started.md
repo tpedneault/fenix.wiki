@@ -10,7 +10,8 @@ add "Open with Fenix" to Explorer. Running a newer installer upgrades in
 place; uninstalling leaves your settings and extensions. A portable zip
 is published beside it.
 
-**Linux:** download the `.tar.gz`, unpack it, and run `fenix`.
+Or with [Scoop](https://scoop.sh):`n`n``powershell`nscoop bucket add fenix https://github.com/tpedneault/scoop-fenix`nscoop install fenix`n`
+`n**Linux:** install the `.deb` or `.rpm` from the release (`sudo apt install ./fenix_<version>_amd64.deb`, `sudo dnf install ./fenix-<version>-1.x86_64.rpm`), or unpack the `.tar.gz` and run `fenix`.
 
 **From source:** see
 [Building](https://github.com/tpedneault/fenix/blob/master/docs/BUILDING.md).
